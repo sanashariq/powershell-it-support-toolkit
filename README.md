@@ -5,6 +5,10 @@
 \## Project Overview
 
 
+## Project Preview
+
+![PowerShell Toolkit Menu](screenshots/toolkit-menu.png)
+
 
 The PowerShell IT Support Toolkit is a Windows administration project designed to automate common IT support and troubleshooting tasks.
 
