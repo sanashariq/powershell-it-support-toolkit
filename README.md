@@ -96,33 +96,19 @@ The toolkit uses PowerShell to collect system information, monitor disk space, d
 
 \## Project Structure
 
-
-
-```text
-
 powershell-it-support-toolkit/
-
 │
-
 ├── scripts/
-
 │   ├── system-info.ps1
-
 │   ├── disk-space-check.ps1
-
 │   ├── network-info.ps1
-
 │   ├── running-processes.ps1
-
 │   └── toolkit-menu.ps1
-
 │
-
 ├── screenshots/
-
+│   └── toolkit-menu.png
+│
 └── README.md
-
-```
 
 
 
@@ -167,28 +153,28 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 \## Learning Objectives
 
 
+Through this project, I practiced:
 
-This project provided hands-on experience with:
-
-
-
-\- PowerShell scripting and automation.
-
-\- Variables, loops, conditional statements, and functions/cmdlets.
-
-\- Windows system administration.
-
-\- Disk and process management.
-
-\- Network configuration and troubleshooting.
-
-\- Organizing and documenting a technical project.
+- Using PowerShell cmdlets to retrieve Windows system information.
+- Querying Windows system data with CIM.
+- Monitoring disk space and identifying low-storage conditions.
+- Retrieving network adapter and IP configuration details.
+- Listing and analyzing running processes.
+- Using loops, conditional statements, and switch statements.
+- Automating common IT support and system administration tasks.
+- Organizing and documenting scripts for a GitHub portfolio.
 
 
 
 \## Project Status
 
 
+**Version 1.0 — Core functionality completed**
 
-Completed initial version. Future improvements may include additional troubleshooting tools, error handling, logging, and enhanced reporting.
+All five scripts have been implemented and tested on Windows 11 using PowerShell 5.1.
+
+Planned improvements:
+- Add error handling and input validation.
+- Implement diagnostic logging.
+- Improve reporting and user feedback.
 
